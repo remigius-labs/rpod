@@ -17,6 +17,7 @@ rm -rf "$r/themes/cabbiev2.cfg" "$r/themes/rockbox_default_icons.cfg" \
        "$r/wps/classic_statusbar.sbs" "$r/wps/classic_statusbar.rsbs" "$r/wps/classic_statusbar" \
        "$r/backdrops/cabbiev2.bmp" "$r/fonts/15-Adobe-Helvetica.fnt"
 cp -r "$repo/theme/.rockbox/." "$r/"
+rm -rf "$r/.claude"   # editor leftovers
 for f in 14-Nimbus 14-Terminus 16-Terminus 16-Terminus-Bold 20-Terminus-Bold 22-Terminus-Bold; do
     cp "$fonts/$f.fnt" "$r/fonts/"
 done

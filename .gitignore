@@ -2,8 +2,10 @@
 /*
 !/.gitignore
 !/README.md
+!/install.sh
 !/CHANGELOG.md
 !/LICENSE
+!/rockbox/
 !/firmware/
 !/theme/
 !/tools/
